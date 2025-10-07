@@ -1,4 +1,20 @@
-package PACKAGE_NAME;
+import java.io.IOException;
+import java.util.Scanner;
 
 public class BEEC1017 {
+
+    public static void main(String[] args) throws IOException {
+        Scanner scanner = new Scanner(System.in);
+
+        int time = scanner.nextInt();
+        int speed = scanner.nextInt();
+
+        double distance = time * speed;
+        double liters = distance / 12.0;
+
+        System.out.printf("%.3f%n", liters);
+
+        scanner.close();
+    }
+
 }

@@ -1,4 +1,6 @@
-package PACKAGE_NAME;
-
 public class problem05 {
+    public static void main(String[] args) {
+        System.out.println("**");
+        System.out.println("**");
+    }
 }
