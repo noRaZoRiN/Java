@@ -1,6 +1,6 @@
 public class problem01 {
     public static void main(String[] args) {
-        String name = "Rufat";
+        String name = "Dan";
         System.out.println("Hello, "+name+"!");
     }
 }
