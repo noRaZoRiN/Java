@@ -4,7 +4,7 @@ public class BEEC1021 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         double N = sc.nextDouble();
-        int valor = (int)(N * 100 + 0.5); // переводим в центы
+        int valor = (int)(N * 100 + 0.5);
 
         System.out.println("NOTAS:");
         System.out.println((valor / 10000) + " nota(s) de R$ 100.00"); valor %= 10000;
