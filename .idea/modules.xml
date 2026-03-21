@@ -2,12 +2,16 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/Array list/Array list.iml" filepath="$PROJECT_DIR$/Array list/Array list.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Array_task/Array_task.iml" filepath="$PROJECT_DIR$/Array_task/Array_task.iml" />
       <module fileurl="file://$PROJECT_DIR$/beecrowd/beecrowd.iml" filepath="$PROJECT_DIR$/beecrowd/beecrowd.iml" />
       <module fileurl="file://$PROJECT_DIR$/bullshit_java.iml" filepath="$PROJECT_DIR$/bullshit_java.iml" />
       <module fileurl="file://$PROJECT_DIR$/lab/lab.iml" filepath="$PROJECT_DIR$/lab/lab.iml" />
       <module fileurl="file://$PROJECT_DIR$/lab-01/lab-01.iml" filepath="$PROJECT_DIR$/lab-01/lab-01.iml" />
       <module fileurl="file://$PROJECT_DIR$/lab02/lab02.iml" filepath="$PROJECT_DIR$/lab02/lab02.iml" />
       <module fileurl="file://$PROJECT_DIR$/lab03/lab03.iml" filepath="$PROJECT_DIR$/lab03/lab03.iml" />
+      <module fileurl="file://$PROJECT_DIR$/src-1/src-1.iml" filepath="$PROJECT_DIR$/src-1/src-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ytytjhjgf/ytytjhjgf.iml" filepath="$PROJECT_DIR$/ytytjhjgf/ytytjhjgf.iml" />
     </modules>
   </component>
 </project>
