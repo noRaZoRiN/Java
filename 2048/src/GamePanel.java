@@ -18,7 +18,7 @@ public class GamePanel extends JPanel {
         gameBoard = new GameBoard();
         // This sets focus on certain panel
         setFocusable(true);
-        addKeyListener(new CustomKeyAdapter(gameBoard, this));
+        addKeyListener(new CustomKey(gameBoard, this));
 
     }
 
